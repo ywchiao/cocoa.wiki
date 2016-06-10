@@ -6,6 +6,6 @@ GitHub 的圖片嵌入預設要給一個 URL，除了網上的圖片外，如果
 * 將圖片放到專案內的 img/
 * git add . && git commit
 * git push origin master
-* 在編輯 wiki (markdown) 時，圖片的 URL 為 https://raw.githubusercontent.com/wiki/ywchiao/img/your-img-file-name。
+* 在編輯 wiki (markdown) 時，圖片的 URL 為 https://raw.githubusercontent.com/wiki/ywchiao/cocoa/img/your-img-file-name。
 
-  例如: `![I love cats](https://raw.githubusercontent.com/wiki/ywchiao/img/i-love-cats.png)`
+  例如: `![I love cats](https://raw.githubusercontent.com/wiki/ywchiao/cocoa/img/i-love-cats.png)`
