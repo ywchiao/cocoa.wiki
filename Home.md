@@ -16,6 +16,6 @@ TODO
 TODO
 
 # 協同開發指南
-* [團隊內部]()
+* [團隊內部](https://github.com/ywchiao/cocoa/wiki/%E5%9C%98%E9%9A%8A%E5%85%A7%E9%83%A8%E5%8D%94%E5%90%8C%E9%96%8B%E7%99%BC)
 * [外部 (尚未開放)]()
 
