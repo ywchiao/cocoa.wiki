@@ -1,6 +1,6 @@
 # Class Diagram
 
-![Brick](https://raw.githubusercontent.com/wiki/ywchiao/cocoa/img/class_diagram/basicBricks.png)  
+![Brick](https://raw.githubusercontent.com/wiki/ywchiao/cocoa/img/class_diagram/brick_base.png)  
 上圖是 Cocoa 基礎類別的 class diagram。  
 
 基本上，Cocoa 的語法積木都是這四種基礎類別的衍生類別：
