@@ -23,8 +23,12 @@
 
 + [Bricks: Sensor]
 
+***
+
 Overview
 --------
+
+***
 
 Basic Bricks
 ------------
@@ -47,3 +51,5 @@ Basic Bricks
 ***
 
 ### SensorBrick ###
+
+SensorBrick 是所有**感測器積木××的××基礎類別××。在初始化階段，感測器積木應首先嘗試和 Arduino 上的韌體溝通
