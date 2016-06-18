@@ -50,15 +50,15 @@ Basic Bricks
 
 ***
 
-##### Brick #####
+#### Brick ####
 
 ***
 
-##### ActionBrick #####
+#### ActionBrick ####
 
 ***
 
-##### BlockBrick #####
+#### BlockBrick ####
 
 _BlockBrick_ 代表一段**程式區塊**；作為一個 Brick 的**容器**(_container_)，BlockBrick 本身並不具備_執行_的方法，但需提供：
 
@@ -66,9 +66,13 @@ _BlockBrick_ 代表一段**程式區塊**；作為一個 Brick 的**容器**(_co
 
     * 移除 － Brick removeBrick(Brick)
 
-    * 
+    * 下一步 － Brick next(void)
 
-##### SensorBrick #####
+等方法介面，供 ActionBrick／UI 呼叫使用。
+
+***
+
+#### SensorBrick ####
 
 _SensorBrick_ 是所有**感測器積木**的**基礎類別**。在初始化階段，感測器積木應首先嘗試和 Arduino 上的韌體溝通，確認感測器*存在*且工作正常。
 
