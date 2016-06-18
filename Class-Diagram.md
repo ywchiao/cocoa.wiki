@@ -44,4 +44,6 @@ Basic Bricks
 
 * [SensorBrick](#sensorbrick)：代表***感測器積木***。所有 SensorBrick 都只提供一個公開的方法：getValue()，用來取得感測器的狀態值。
 
+***
+
 ### SensorBrick ###
