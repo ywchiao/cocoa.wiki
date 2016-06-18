@@ -1,8 +1,8 @@
-1. [Class Diagram](#Class-Diagram)
+1. [Class Diagram](#class-diagram)
 
 asdfasdfasf
 
-# Class Diagram
+#Class Diagram
 
 ![Brick](https://raw.githubusercontent.com/wiki/ywchiao/cocoa/img/class_diagram/brick_base.png)  
 上圖是 Cocoa 基礎類別的 class diagram。  
