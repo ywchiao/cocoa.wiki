@@ -10,7 +10,17 @@ Cocoa 是一個將圖像化程式設計帶進 Mobile 設備和 Arduino 世界的
 * [程式積木] (https://github.com/ywchiao/cocoa/wiki/%E7%A8%8B%E5%BC%8F%E7%A9%8D%E6%9C%A8)
 
 # 預期規劃
-TODO
+
+* 系統架構
+    + TODO
+
+* [Class Diagrams]
+    + [Block 語言] (https://github.com/ywchiao/cocoa/wiki/%E7%A8%8B%E5%BC%8F%E7%A9%8D%E6%9C%A8) (TODO: 取個簡單的名字)
+    + 系統
+        - UI (TODO)
+        - 網路通訊 (TODO)
+        - APIs (TODO)
+    + Arduino 端 (TODO)
 
 # 必要準備 (pre-requisite)
 TODO
