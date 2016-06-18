@@ -11,6 +11,6 @@
    所有 Cocoa 程式的操作 (opertaion)積木都應該***繼承*** ActionBrick，並實作 (implement) ActionBrick 的
    perform() 方法，以提供一𦤶的程式介面 (api)。
 
-1. BlockBrick：代表***區塊積木***。BlockBrick 本身並無 perform() 的方法，但提供一個***有序串列*** (ordered-list) 來記錄***程式碼區塊***裡的𠔏它 Brick。像 LoopBrick (迴圈) /BranchBrick (分支) 等***流程控制***的動作積木就可能由一 (1) 至多個 BlockBrick 構成。
+1. BlockBrick：代表***區塊積木***。BlockBrick 本身並無 perform() 的方法，但提供一個***有序串列*** (ordered-list) 來記錄***程式碼區塊***裡的其它 Brick。像 LoopBrick (迴圈) /BranchBrick (分支) 等***流程控制***的動作積木就可能由一 (1) 至多個 BlockBrick 構成。
 
 1. SensorBrick：代表***感測器積木***。所有 SensorBrick 都只提供一個公開的方法：getValue()，用來取得感測器的狀態值。
