@@ -15,7 +15,7 @@
     * [Brick]
     * [ActionBrick]
     * [BlockBrick]
-    * [SensorBrick]
+    * [SensorBrick](#sensorbrick)
 
 + [Bricks: Action]
 
@@ -42,6 +42,6 @@ Basic Bricks
 
 * BlockBrick：代表***區塊積木***。BlockBrick 本身並無 perform() 的方法，但提供一個***有序串列*** (ordered-list) 來記錄***程式碼區塊***裡的其它 Brick。像 LoopBrick (迴圈) /BranchBrick (分支) 等***流程控制***的動作積木就可能由一 (1) 至多個 BlockBrick 構成。
 
-* [SensorBrick] (#SensorBrick)：代表***感測器積木***。所有 SensorBrick 都只提供一個公開的方法：getValue()，用來取得感測器的狀態值。
+* [SensorBrick](#sensorbrick)：代表***感測器積木***。所有 SensorBrick 都只提供一個公開的方法：getValue()，用來取得感測器的狀態值。
 
 ### SensorBrick ###
