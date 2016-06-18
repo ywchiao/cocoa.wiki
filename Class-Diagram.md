@@ -12,9 +12,9 @@
 + [Overview](#overview)
 
 + [Bricks: Basic](#basic-bricks)
-    * [Brick]
-    * [ActionBrick]
-    * [BlockBrick]
+    * [Brick](#brick)
+    * [ActionBrick](#actionbrick)
+    * [BlockBrick](#blockbrick)
     * [SensorBrick](#sensorbrick)
 
 + [Bricks: Action]
@@ -38,20 +38,38 @@ Basic Bricks
 
 基本上，Cocoa 的語法積木都是這四種基礎類別的衍生類別：
 
-* Brick：語法積木的基礎類別 (basis)；Brick 定義了語法積木的***基礎型別***(base type)及𠔏通操作。  
+* [Brick](#brick)：語法積木的基礎類別 (basis)；Brick 定義了語法積木的***基礎型別***(base type)及𠔏通操作。  
    
-* ActionBrick：代表***動作積木***或程式語言裡的陳述/運算式 (statement/expression)的***基礎類別***；* 
+* [ActionBrick](#actionbrick)：代表***動作積木***或程式語言裡的陳述/運算式 (statement/expression)的***基礎類別***；* 
    所有 Cocoa 程式的操作 (opertaion)積木都應該***繼承*** ActionBrick，並實作 (implement) ActionBrick 的
    perform() 方法，以提供一𦤶的程式介面 (api)。
 
-* BlockBrick：代表***區塊積木***。BlockBrick 本身並無 perform() 的方法，但提供一個***有序串列*** (ordered-list) 來記錄***程式碼區塊***裡的其它 Brick。像 LoopBrick (迴圈) /BranchBrick (分支) 等***流程控制***的動作積木就可能由一 (1) 至多個 BlockBrick 構成。
+* [BlockBrick](#blockbrick)：代表***區塊積木***。BlockBrick 本身並無 perform() 的方法，但提供一個***有序串列*** (ordered-list) 來記錄***程式碼區塊***裡的其它 Brick。像 LoopBrick (迴圈) /BranchBrick (分支) 等***流程控制***的動作積木就可能由一 (1) 至多個 BlockBrick 構成。
 
 * [SensorBrick](#sensorbrick)：代表***感測器積木***。所有 SensorBrick 都只提供一個公開的方法：getValue()，用來取得感測器的狀態值。
 
 ***
 
-### SensorBrick ###
+##### Brick #####
 
-SensorBrick 是所有**感測器積木**的**基礎類別**。在初始化階段，感測器積木應首先嘗試和 Arduino 上的韌體溝通，確認感測器*存在*且工作正常。
+***
+
+##### ActionBrick #####
+
+***
+
+##### BlockBrick #####
+
+_BlockBrick_ 代表一段**程式區塊**；作為一個 Brick 的**容器**(_container_)，BlockBrick 本身並不具備_執行_的方法，但需提供：
+
+    * 插入 - void insertBrick(int, Brick)
+
+    * 移除 － Brick removeBrick(Brick)
+
+    * 
+
+##### SensorBrick #####
+
+_SensorBrick_ 是所有**感測器積木**的**基礎類別**。在初始化階段，感測器積木應首先嘗試和 Arduino 上的韌體溝通，確認感測器*存在*且工作正常。
 
 ***
