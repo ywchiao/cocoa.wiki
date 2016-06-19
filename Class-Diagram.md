@@ -38,7 +38,7 @@ Basic Bricks
 
 基本上，Cocoa 的語法積木都是這四種基礎類別的衍生類別：
 
-* [Brick](#brick)：語法積木的基礎類別 (basis)；Brick 定義了語法積木的***基礎型別***(base type)及共通操作。  
+* [Brick](#brick)：語法積木的基礎類別 (basis)；Brick 定義了語法積木的***基礎型別*** (base type)及共通操作。  
    
 * [ActionBrick](#actionbrick)：代表***動作積木***或程式語言裡的陳述/運算式 (statement/expression)的***基礎類別***；* 
    所有 Cocoa 程式的操作 (opertaion)積木都應該***繼承*** ActionBrick，並實作 (implement) ActionBrick 的
@@ -60,7 +60,7 @@ Basic Bricks
 
 #### BlockBrick ####
 
-_BlockBrick_ 代表一段**程式區塊**；作為一個 Brick 的**容器**(_container_)，BlockBrick 本身並不具備_執行_的方法，但需提供：
+_BlockBrick_ 代表一段**程式區塊**；作為一個 Brick 的**容器** (_container_)，BlockBrick 本身並不具備_執行_的方法，但需提供：
 
     * 插入 - void insertBrick(int, Brick)
 
