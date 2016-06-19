@@ -40,7 +40,7 @@ Basic Bricks
 
 * [Brick](#brick)：語法積木的基礎類別 (basis)；Brick 定義了語法積木的***基礎型別*** (base type)及共通操作。  
    
-* [ActionBrick](#actionbrick)：代表***動作積木***或程式語言裡的陳述/運算式 (statement/expression)的***基礎類別***；* 
+* [ActionBrick](#actionbrick)：代表***動作積木***或程式語言裡的陳述/運算式 (statement/expression)的***基礎類別***; 
    所有 Cocoa 程式的操作 (opertaion)積木都應該***繼承*** ActionBrick，並實作 (implement) ActionBrick 的
    perform() 方法，以提供一至的程式介面 (api)。
 
