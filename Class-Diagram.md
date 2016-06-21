@@ -62,9 +62,9 @@ Basic Bricks
 
 _BlockBrick_ 代表一段**程式區塊**；作為一個 Brick 的**容器** (_container_)，BlockBrick 本身並不具備_執行_的方法，但需提供：
 
-    * 插入 - void insertBrick(int, Brick)
+    * 插入 - void insert(int, Brick)
 
-    * 移除 － Brick removeBrick(Brick)
+    * 移除 － Brick remove(Brick)
 
     * 下一步 － Brick next(void)
 
