@@ -42,7 +42,7 @@ Basic Bricks
    
 * [ActionBrick](#actionbrick)：代表***動作積木***或程式語言裡的陳述/運算式 (statement/expression)的***基礎類別***; 
    所有 Cocoa 程式的操作 (opertaion)積木都應該***繼承*** ActionBrick，並實作 (implement) ActionBrick 的
-   perform() 方法，以提供一至的程式介面 (api)。
+   perform() 方法，以提供一致的程式介面 (api)。
 
 * [BlockBrick](#blockbrick)：代表***區塊積木***。BlockBrick 本身並無 perform() 的方法，但提供一個***有序串列*** (ordered-list) 來記錄***程式碼區塊***裡的其它 Brick。像 LoopBrick (迴圈) /BranchBrick (分支) 等***流程控制***的動作積木就可能由一至多個 BlockBrick 構成。
 
