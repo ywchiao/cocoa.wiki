@@ -11,3 +11,5 @@ Omino 是一個類似 Scratch 的 Drag & Drop 圖像式程式語言 (programming
 + Lego/Lego MindStorm
 
 + Scratch
+
++ Tetris
