@@ -12,9 +12,11 @@ Cocoa 是一個將圖像化程式設計帶進 Mobile 設備和 Arduino 世界的
 # 預期規劃
 
 * 系統架構
+    + Arduino 端 (TODO)
+
     + [Mobile] (https://github.com/ywchiao/cocoa/wiki/%E7%A8%8B%E5%BC%8F%E6%9E%B6%E6%A7%8B-%E7%A7%BB%E5%8B%95%E7%AB%AF) 端
 
-    + Arduino 端 (TODO)
+    + [Omino Language] ()
 
 * [Class Diagrams]
     + [Omino 語言] (https://github.com/ywchiao/cocoa/wiki/Class-Diagram)
