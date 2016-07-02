@@ -17,7 +17,7 @@ Cocoa 是一個將圖像化程式設計帶進 Mobile 設備和 Arduino 世界的
     + Arduino 端 (TODO)
 
 * [Class Diagrams]
-    + [Block 語言] (https://github.com/ywchiao/cocoa/wiki/Class-Diagram) (TODO: 取個簡單的名字)
+    + [Omino 語言] (https://github.com/ywchiao/cocoa/wiki/Class-Diagram)
     + 系統
         - UI (TODO)
         - 網路通訊 (TODO)
