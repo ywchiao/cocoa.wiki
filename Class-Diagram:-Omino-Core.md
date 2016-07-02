@@ -7,7 +7,7 @@
 ************************
 
 
-這一頁介紹 Cocoa 專案的類別架構與說明，依序為
+這一頁介紹 Omino 語言核心模組的類別架構與說明，依序為
 
 + [Overview](#overview)
 
@@ -34,14 +34,14 @@ Basic Bricks
 ------------
 
 ![Brick](https://raw.githubusercontent.com/wiki/ywchiao/cocoa/img/class_diagram/brick_base.png)  
-上圖是 Cocoa 基礎類別的 class diagram。  
+上圖是 Omino 基礎類別的 class diagram。  
 
-基本上，Cocoa 的語法積木都是這四種基礎類別的衍生類別：
+基本上，Omino 的語法積木都是這四種基礎類別的衍生類別：
 
 * [Brick](#brick)：語法積木的基礎類別 (basis)；Brick 定義了語法積木的***基礎型別*** (base type)及共通操作。  
    
 * [ActionBrick](#actionbrick)：代表***動作積木***或程式語言裡的陳述/運算式 (statement/expression)的***基礎類別***; 
-   所有 Cocoa 程式的操作 (opertaion)積木都應該***繼承*** ActionBrick，並實作 (implement) ActionBrick 的
+   所有 Omino 程式的操作 (opertaion)積木都應該***繼承*** ActionBrick，並實作 (implement) ActionBrick 的
    perform() 方法，以提供一致的程式介面 (api)。
 
 * [BlockBrick](#blockbrick)：代表***區塊積木***。BlockBrick 本身並無 perform() 的方法，但提供一個***有序串列*** (ordered-list) 來記錄***程式碼區塊***裡的其它 Brick。像 LoopBrick (迴圈) /BranchBrick (分支) 等***流程控制***的動作積木就可能由一至多個 BlockBrick 構成。
