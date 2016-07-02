@@ -26,7 +26,7 @@ Omino 是一個類似 Scratch 的 Drag & Drop 圖像式程式語言 (programming
 
 #### 範例
 
-  一個完整的 Omino 程式可以視作是對某個特定 FSM (Finite State Machine)的視覺化描述，所有的__狀態__(states)都已因應預先設定好的問題需求而以不同的 StateBrick 準備好。舉例而言，假定要用 Omino 寫一個 LED 閃燈的程式。程式的功能為開始執行後，LED 燈會不斷的明滅閃爍，而當明滅到指定次數，如 10 次，後，程式結束。要作到這樣的程式，使用者可能會需要：
+  一個完整的 Omino 程式可以視作是對某個特定 FSM (Finite State Machine)的視覺化描述，所有的__狀態__(states)都根據預先設定好的問題需求而以不同的 StateBrick 準備好。舉例而言，假定要用 Omino 寫一個 LED 閃燈的程式。程式的功能為開始執行後，LED 燈會不斷的明滅閃爍，而當明滅到指定次數，如 10 次後，程式結束。要做到這樣的程式，使用者可能會需要：
 
     . repeat: 一個 LoopBrick，用來控制重複的次數
 
