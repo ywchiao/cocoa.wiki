@@ -5,5 +5,5 @@ Cocoa 專案希望打造一個結合手機 (Mobile) 和機器人 (Arduino bots)�
 
   * 程式完全在手機/平板上撰寫，執行。大幅提高它的__移動性__(mobility)
 
-  * 程式運作和機器人 (Arduino bots)深度整合。程式
+  * 程式運作透過 wifi 網路__遙控__機器人（Arduino bots)，而非燒錄進機器人的 flash 內。
 
