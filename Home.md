@@ -12,7 +12,7 @@ Cocoa 是一個將圖像化程式設計帶進 Mobile 設備和 Arduino 世界的
 # 預期規劃
 
 * 系統架構
-    + [概觀 (Overview)] ()
+    + [概觀 (Overview)] (https://github.com/ywchiao/cocoa/wiki/%E6%A6%82%E8%A7%80-Overview)
 
     + Arduino 端 (TODO)
 
